@@ -1,0 +1,22 @@
+{
+    "name": "pxt-jacdac",
+    "version": "1.9.42",
+    "description": "Jacdac for MakeCode, with the STeaMi board",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/steamicc/pxt-jacdac.git"
+    },
+    "files": [
+        "**/pxt.json",
+        "**/*.ts",
+        "**/*.c",
+        "**/*.cpp",
+        "**/*.h",
+        "**/*.md",
+        "**/_locales/**",
+        "!docs/**",
+        "!tools/**",
+        "!genaisrc/**"
+    ]
+}
