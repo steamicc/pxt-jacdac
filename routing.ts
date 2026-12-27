@@ -1967,6 +1967,10 @@ namespace jacdac {
             EVT_DATA_READY,
             consumePackets
         )
+        // Packets are received since __physStart(). app.cpp only raises the event for the first one,
+        // and not again until the queue is emptied: if it came before this handler, nothing would
+        // ever be read.
+        control.raiseEvent(jacdac.__physId(), EVT_DATA_READY)
         control.internalOnEvent(jacdac.__physId(), EVT_QUEUE_ANNOUNCE, () =>
             jacdac.bus.queueAnnounce()
         )
