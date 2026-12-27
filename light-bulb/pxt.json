@@ -20,6 +20,6 @@
     ],
     "dependencies": {
         "core": "*",
-        "jacdac": "github:jacdac/pxt-jacdac"
+        "jacdac": "github:steamicc/pxt-jacdac"
     }
 }

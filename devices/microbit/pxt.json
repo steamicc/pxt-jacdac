@@ -6,8 +6,8 @@
         "core": "*",
         "radio": "*",
         "microphone": "*",
-        "jacdac": "github:jacdac/pxt-jacdac",
-        "jacdac-servers": "github:jacdac/pxt-jacdac/servers"
+        "jacdac": "github:steamicc/pxt-jacdac",
+        "jacdac-servers": "github:steamicc/pxt-jacdac/servers"
     },
     "files": [
         "README.md",

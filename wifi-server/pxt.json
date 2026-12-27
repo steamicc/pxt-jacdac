@@ -5,9 +5,9 @@
     "dependencies": {
         "core": "*",
         "net": "*",
-        "jacdac": "github:jacdac/pxt-jacdac",
-        "jacdac-servers": "github:jacdac/pxt-jacdac/servers",
-        "jacdac-wifi": "github:jacdac/pxt-jacdac/wifi"
+        "jacdac": "github:steamicc/pxt-jacdac",
+        "jacdac-servers": "github:steamicc/pxt-jacdac/servers",
+        "jacdac-wifi": "github:steamicc/pxt-jacdac/wifi"
     },
     "files": [
         "server.ts"

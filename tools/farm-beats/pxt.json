@@ -5,13 +5,13 @@
         "core": "*",
         "microphone": "*",
         "data-streamer": "github:microsoft/pxt-data-streamer",
-        "jacdac": "github:jacdac/pxt-jacdac",
-        "jacdac-light-level": "github:jacdac/pxt-jacdac/light-level",
-        "jacdac-temperature": "github:jacdac/pxt-jacdac/temperature",
-        "jacdac-humidity": "github:jacdac/pxt-jacdac/humidity",
-        "jacdac-relay": "github:jacdac/pxt-jacdac/relay",
-        "jacdac-soil-moisture": "github:jacdac/pxt-jacdac/soil-moisture",
-        "jacdac-uv-index": "github:jacdac/pxt-jacdac/uv-index"
+        "jacdac": "github:steamicc/pxt-jacdac",
+        "jacdac-light-level": "github:steamicc/pxt-jacdac/light-level",
+        "jacdac-temperature": "github:steamicc/pxt-jacdac/temperature",
+        "jacdac-humidity": "github:steamicc/pxt-jacdac/humidity",
+        "jacdac-relay": "github:steamicc/pxt-jacdac/relay",
+        "jacdac-soil-moisture": "github:steamicc/pxt-jacdac/soil-moisture",
+        "jacdac-uv-index": "github:steamicc/pxt-jacdac/uv-index"
     },
     "files": [
         "main.ts",
