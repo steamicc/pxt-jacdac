@@ -1193,6 +1193,7 @@ namespace jacdac {
         private handleConnected() {
             this.config.resend()
             this.emit(CONNECT)
+            this.raiseEvent(ClientConnectionState.Connected)
         }
 
         _detach() {
@@ -1204,6 +1205,7 @@ namespace jacdac {
                 bus.detachClient(this)
             }
             this.emit(DISCONNECT)
+            this.raiseEvent(ClientConnectionState.Disconnected)
         }
 
         sendCommand(pkt: JDPacket) {
