@@ -5,9 +5,9 @@
     "dependencies": {
         "core": "*",
         "gamepad": "*",
-        "jacdac": "github:jacdac/pxt-jacdac",
-        "jacdac-servers": "github:jacdac/pxt-jacdac/servers",
-        "jacdac-hid-joystick": "github:jacdac/pxt-jacdac/hid-joystick"
+        "jacdac": "github:steamicc/pxt-jacdac",
+        "jacdac-servers": "github:steamicc/pxt-jacdac/servers",
+        "jacdac-hid-joystick": "github:steamicc/pxt-jacdac/hid-joystick"
     },
     "files": [
         "server.ts"

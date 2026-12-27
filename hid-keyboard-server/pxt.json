@@ -5,9 +5,9 @@
     "dependencies": {
         "core": "*",
         "keyboard": "*",
-        "jacdac": "github:jacdac/pxt-jacdac",
-        "jacdac-servers": "github:jacdac/pxt-jacdac/servers",
-        "jacdac-hid-keyboard": "github:jacdac/pxt-jacdac/hid-keyboard"
+        "jacdac": "github:steamicc/pxt-jacdac",
+        "jacdac-servers": "github:steamicc/pxt-jacdac/servers",
+        "jacdac-hid-keyboard": "github:steamicc/pxt-jacdac/hid-keyboard"
     },
     "files": [
         "server.ts"
