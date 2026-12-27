@@ -126,6 +126,15 @@ namespace modules {
         }
 
         /**
+         * Some modules sleep after a power-up and raise no event until their reading is
+         * streamed: a program that only waits for a gesture has to ask for it too.
+         */
+        protected registerEvent(value: number, handler: () => void) {
+            super.registerEvent(value, handler)
+            this.setStreaming(true)
+        }
+
+        /**
          * Register code to run when an event is raised
          */
         //% group="Movement"
