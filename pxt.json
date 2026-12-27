@@ -14,6 +14,7 @@
         "jdutil.c",
         "app.cpp",
         "hw.cpp",
+        "hw-stm32wb.cpp",
         "led.cpp",
         "hw-esp32.c",
         "jdsim.ts",
@@ -78,7 +79,8 @@
         "nonmaker.ts": "!target:maker",
         "maker.ts": "target:maker",
         "test.microbit.ts": "target:microbit || target:calliopemini",
-        "hw.cpp": "!core---esp32 && !core---esp32s2",
+        "hw.cpp": "!core---esp32 && !core---esp32s2 && !target:steami",
+        "hw-stm32wb.cpp": "target:steami",
         "hw-esp32.c": "core---esp32 || core---esp32s2"
     },
     "public": true,
@@ -90,7 +92,8 @@
         "arcade",
         "maker",
         "microbit",
-        "calliopemini"
+        "calliopemini",
+        "steami"
     ],
     "preferredEditor": "tsprj",
     "disablesVariants": [

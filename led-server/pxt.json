@@ -20,7 +20,8 @@
         "maker",
         "microbit",
         "arcade",
-        "calliopemini"
+        "calliopemini",
+        "steami"
     ],
     "preferredEditor": "tsprj"
 }

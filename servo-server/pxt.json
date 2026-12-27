@@ -20,7 +20,8 @@
     },
     "supportedTargets": [
         "microbit",
-        "calliopemini"
+        "calliopemini",
+        "steami"
     ],
     "preferredEditor": "tsprj"
 }

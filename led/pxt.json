@@ -15,7 +15,8 @@
         "arcade",
         "microbit",
         "maker",
-        "calliopemini"
+        "calliopemini",
+        "steami"
     ],
     "fileDependencies": {
         "test.microbit.ts": "target:microbit || target:calliopemini"

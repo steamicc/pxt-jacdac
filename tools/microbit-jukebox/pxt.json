@@ -63,7 +63,8 @@
     },
     "supportedTargets": [
         "microbit",
-        "calliopemini"
+        "calliopemini",
+        "steami"
     ],
     "fileDependencies": {
         "microbit.ts": "target:microbit",
