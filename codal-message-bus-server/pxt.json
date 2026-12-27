@@ -17,7 +17,8 @@
         "microbit",
         "arcade",
         "maker",
-        "calliopemini"
+        "calliopemini",
+        "steami"
     ],
     "dependencies": {
         "core": "*",
