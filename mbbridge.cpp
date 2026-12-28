@@ -2,8 +2,10 @@
 #include "jdlow.h"
 #include "mbbridge.h"
 
-#if defined(MICROBIT_CODAL) && MICROBIT_CODAL
+#ifdef JD_EXCHANGE_BUFFER
 
+// The editor of the STeaMi already has these.
+#ifndef STM32WB55xx
 namespace pxt {
 void (*logJDFrame)(const uint8_t *data);
 void (*sendJDFrame)(const uint8_t *data);
@@ -11,6 +13,7 @@ uint64_t current_time_us() {
     return system_timer_current_time_us();
 }
 } // namespace pxt
+#endif
 
 #if CONFIG_ENABLED(DEVICE_BLE) && CONFIG_ENABLED(JACDAC_BLE_TRANSPORT)
 #else
@@ -51,8 +54,19 @@ static void pushOutData(const jd_frame_t *frame) {
     bp[0] = src[0]; // first word copied last to ensure atomicity
 }
 
-// a nice unused interrupt
-extern "C" void TEMP_IRQHandler() {
+// a nice unused interrupt, which the computer raises
+#ifdef STM32WB55xx
+// the STeaMi has no segment LCD
+#define EXCHANGE_IRQn LCD_IRQn
+#define EXCHANGE_IRQHandler LCD_IRQHandler
+#define STACK_TOP _estack
+#else
+#define EXCHANGE_IRQn TEMP_IRQn
+#define EXCHANGE_IRQHandler TEMP_IRQHandler
+#define STACK_TOP __StackTop
+#endif
+
+extern "C" void EXCHANGE_IRQHandler() {
     logq_poke();
 }
 
@@ -85,24 +99,30 @@ static void logq_poke() {
     target_enable_irq();
 }
 
-extern "C" uint32_t __StackTop;
+extern "C" uint32_t STACK_TOP;
 
 void mbbridge_init() {
     // microbit_panic_timeout(0);
 
     buff = (ExchangeBuffer *)app_alloc(sizeof(*buff));
     memset(buff, 0, sizeof(*buff));
-    buff->irqn = TEMP_IRQn;
+    buff->irqn = EXCHANGE_IRQn;
     memcpy(buff->magic, "JDmx\xe9\xc0\xa6\xb0", 8);
     buff->recvBuf[2] = 0xff; // we'll wait until this is cleared by the computer
 
+#ifdef STM32WB55xx
+    // after the timer and the DMA of the Jacdac line, which must not wait
+    NVIC_SetPriority((IRQn_Type)buff->irqn, (1 << __NVIC_PRIO_BITS) - 1);
+    // the probe reads the RAM while the core sleeps too
+    DBGMCU->CR |= DBGMCU_CR_DBG_SLEEP;
+#endif
     NVIC_ClearPendingIRQ((IRQn_Type)buff->irqn);
     NVIC_EnableIRQ((IRQn_Type)buff->irqn);
 
     pxt::logJDFrame = logFrame;
 
     // store the address to the top of the exchange buffer at the very bottom of the stack (which is otherwise unused)
-    (&__StackTop)[-1] = (uint32_t)buff;
+    (&STACK_TOP)[-1] = (uint32_t)buff;
 }
 
 } // namespace jacdac

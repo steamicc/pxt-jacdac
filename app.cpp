@@ -207,7 +207,7 @@ extern "C" int jd_pin_num() {
 void __physStart() {
     jd_init();
     sendJDFrame = sendExtFrame;
-#if defined(MICROBIT_CODAL) && MICROBIT_CODAL
+#ifdef JD_EXCHANGE_BUFFER
 #if CONFIG_ENABLED(DEVICE_BLE) && CONFIG_ENABLED(JACDAC_BLE_TRANSPORT)
     jdble_init();
 #else

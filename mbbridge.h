@@ -1,7 +1,12 @@
 #ifndef __MBBRIDGE_H
 #define __MBBRIDGE_H
 
-#if defined(MICROBIT_CODAL) && MICROBIT_CODAL
+// The exchange buffer that a debug probe (DAPLink) reads and writes while the program runs.
+#if (defined(MICROBIT_CODAL) && MICROBIT_CODAL) || defined(STM32WB55xx)
+#define JD_EXCHANGE_BUFFER 1
+#endif
+
+#ifdef JD_EXCHANGE_BUFFER
 namespace pxt {
 extern void (*logJDFrame)(const uint8_t *data);
 extern void (*sendJDFrame)(const uint8_t *data);
