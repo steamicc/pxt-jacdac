@@ -101,6 +101,13 @@ static void logq_poke() {
 
 extern "C" uint32_t STACK_TOP;
 
+#ifdef STM32WB55xx
+// Where every firmware of the STeaMi leaves the address of its buffer: the last word of the SRAM2A
+// open to the program. The tables of the radio lie before it.
+#define COMMON_ADDRESS_WORD 0x200327FC
+extern "C" uint8_t _eMB_MEM2 __attribute__((weak)); // end of these tables
+#endif
+
 void mbbridge_init() {
     // microbit_panic_timeout(0);
 
@@ -123,6 +130,10 @@ void mbbridge_init() {
 
     // store the address to the top of the exchange buffer at the very bottom of the stack (which is otherwise unused)
     (&STACK_TOP)[-1] = (uint32_t)buff;
+#ifdef STM32WB55xx
+    if ((uint32_t)&_eMB_MEM2 <= COMMON_ADDRESS_WORD)
+        *(volatile uint32_t *)COMMON_ADDRESS_WORD = (uint32_t)buff;
+#endif
 }
 
 } // namespace jacdac
