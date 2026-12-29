@@ -44,6 +44,8 @@ namespace jacdac {
     export const REGISTER_REFRESH_RATE = 250
     export const REGISTER_OPTIONAL_REFRESH_RATE = 1000
     export const REGISTER_READ_TIMEOUT = 750
+    /** After this time, a client without a module does not wait for one: 500 ms to be announced, 1 s to be bound, and a margin. */
+    export const CLIENT_DISCOVERY_TIMEOUT = 3000
 
     export class Bus extends jacdac.EventSource {
         readonly servers: Server[] = []
@@ -942,10 +944,10 @@ namespace jacdac {
         pauseUntilValues(timeOut?: number) {
             const manualQuery = this.code !== SystemReg.Reading
             if (manualQuery) this.query()
-            if (!this.hasValues()) {
+            if (!this.hasValues() && this.service.canAnswer()) {
                 pauseUntil(() => {
                     const values = this.hasValues()
-                    if (values) return true
+                    if (values || !this.service.canAnswer()) return true
                     if (manualQuery) this.query()
                     return false
                 }, timeOut || REGISTER_READ_TIMEOUT)
@@ -1043,6 +1045,7 @@ namespace jacdac {
         serviceIndex: number
         protected supressLog: boolean
         started: boolean
+        private startTime: number
         protected advertisementData: Buffer
         protected systemActive = false
         private _registeredEvents: number[]
@@ -1267,8 +1270,19 @@ namespace jacdac {
         start() {
             if (this.started) return
             this.started = true
+            this.startTime = control.millis()
             jacdac.start()
             jacdac.bus.startClient(this)
+        }
+
+        /**
+         * False when no module is bound and the time to find one is over
+         */
+        canAnswer() {
+            return (
+                this.isConnected() ||
+                control.millis() - this.startTime < CLIENT_DISCOVERY_TIMEOUT
+            )
         }
 
         destroy() {
