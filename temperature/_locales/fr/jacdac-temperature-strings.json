@@ -1,0 +1,12 @@
+{
+  "jacdac.TemperatureVariant.Body|block": "corporel",
+  "jacdac.TemperatureVariant.Indoor|block": "intérieur",
+  "jacdac.TemperatureVariant.Outdoor|block": "extérieur",
+  "modules.TemperatureClient.onTemperatureChangedBy|block": "quand la température du %temperature change de %threshold (°C)",
+  "modules.TemperatureClient.temperature|block": "température du %temperature (°C)",
+  "modules.temperature1|block": "capteur 1",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Environment": "Environnement"
+}

@@ -9,7 +9,9 @@
     "files": [
         "constants.ts",
         "client.g.ts",
-        "_locales/de/jacdac-potentiometer-strings.json"
+        "_locales/de/jacdac-potentiometer-strings.json",
+        "_locales/fr/jacdac-potentiometer-strings.json",
+        "_locales/fr/jacdac-potentiometer-jsdoc-strings.json"
     ],
     "supportedTargets": [
         "arcade",

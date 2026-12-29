@@ -5,7 +5,9 @@
     "files": [
         "constants.ts",
         "client.ts",
-        "_locales/de/jacdac-temperature-strings.json"
+        "_locales/de/jacdac-temperature-strings.json",
+        "_locales/fr/jacdac-temperature-strings.json",
+        "_locales/fr/jacdac-temperature-jsdoc-strings.json"
     ],
     "supportedTargets": [
         "microbit",

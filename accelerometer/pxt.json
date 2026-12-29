@@ -9,7 +9,9 @@
     "files": [
         "constants.ts",
         "client.g.ts",
-        "_locales/de/jacdac-accelerometer-strings.json"
+        "_locales/de/jacdac-accelerometer-strings.json",
+        "_locales/fr/jacdac-accelerometer-strings.json",
+        "_locales/fr/jacdac-accelerometer-jsdoc-strings.json"
     ],
     "supportedTargets": [
         "arcade",

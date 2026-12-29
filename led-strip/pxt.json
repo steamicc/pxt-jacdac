@@ -10,7 +10,9 @@
         "constants.ts",
         "encoder.ts",
         "client.ts",
-        "_locales/de/jacdac-led-strip-strings.json"
+        "_locales/de/jacdac-led-strip-strings.json",
+        "_locales/fr/jacdac-led-strip-strings.json",
+        "_locales/fr/jacdac-led-strip-jsdoc-strings.json"
     ],
     "testFiles": [
         "test.microbit.ts"

@@ -1,0 +1,17 @@
+{
+  "JDDimension.Strength|block": "intensité",
+  "JDDimension.X|block": "x",
+  "JDDimension.Y|block": "y",
+  "JDDimension.Z|block": "z",
+  "jacdac.Client.isConnected|block": "le %client est connecté",
+  "jacdac.Client.onConnectionChanged|block": "quand le %client $state",
+  "jacdac.ClientConnectionState.Connected|block": "est connecté",
+  "jacdac.ClientConnectionState.Disconnected|block": "est déconnecté",
+  "jacdac.loggerClient|block": "journal",
+  "jacdac|block": "Jacdac",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Roles": "Connexion",
+  "{id:group}Settings": "Réglages"
+}

@@ -1,0 +1,23 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.LedStripClient": "Un module qui commande un ruban de LED de couleur.",
+  "modules.LedStripClient.actualBrightness": "Luminosité obtenue, de 0 à 1. Elle peut être plus faible que la luminosité demandée, quand le module limite sa consommation.",
+  "modules.LedStripClient.brightness": "Luminosité demandée, de 0 (éteint) à 1.",
+  "modules.LedStripClient.configure": "Indiquer le nombre et le type des LED du ruban.",
+  "modules.LedStripClient.lightType": "Le type de LED du ruban.",
+  "modules.LedStripClient.maxPixels": "Le plus grand nombre de LED que le module peut commander.",
+  "modules.LedStripClient.maxPower": "Courant maximal que le ruban peut consommer, en milliampères.",
+  "modules.LedStripClient.numColumns": "Nombre de colonnes, si les LED forment une matrice.",
+  "modules.LedStripClient.numPixels": "Nombre de LED du ruban.",
+  "modules.LedStripClient.numRepeats": "Nombre de fois où l'animation est jouée. 0 : sans fin.",
+  "modules.LedStripClient.setAll": "Donner la même couleur à toutes les LED.",
+  "modules.LedStripClient.setBrightness": "Choisir la luminosité, de 0 (éteint) à 1.",
+  "modules.LedStripClient.setLightType": "Choisir le type de LED du ruban.",
+  "modules.LedStripClient.setMaxPower": "Limiter le courant que le ruban peut consommer, en milliampères.",
+  "modules.LedStripClient.setNumColumns": "Indiquer le nombre de colonnes, si les LED forment une matrice.",
+  "modules.LedStripClient.setNumPixels": "Indiquer le nombre de LED du ruban.",
+  "modules.LedStripClient.setNumRepeats": "Choisir combien de fois l'animation est jouée. 0 : sans fin.",
+  "modules.LedStripClient.setPixel": "Changer la couleur d'une LED. La première porte le numéro 0.",
+  "modules.LedStripClient.showAnimation": "Jouer une animation, après celles qui sont déjà en attente.",
+  "modules.LedStripClient.variant": "La forme du ruban."
+}

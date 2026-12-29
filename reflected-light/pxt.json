@@ -6,7 +6,9 @@
         "constants.ts",
         "client.g.ts",
         "clients.ts",
-        "_locales/de/jacdac-reflected-light-strings.json"
+        "_locales/de/jacdac-reflected-light-strings.json",
+        "_locales/fr/jacdac-reflected-light-strings.json",
+        "_locales/fr/jacdac-reflected-light-jsdoc-strings.json"
     ],
     "testFiles": [],
     "supportedTargets": [

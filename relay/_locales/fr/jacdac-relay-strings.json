@@ -1,0 +1,12 @@
+{
+  "jacdac.RelayVariant.Electromechanical|block": "électromécanique",
+  "jacdac.RelayVariant.Reed|block": "à lames souples",
+  "jacdac.RelayVariant.SolidState|block": "statique",
+  "modules.RelayClient.active|block": "le %relay est activé",
+  "modules.RelayClient.setActive|block": "mettre le %relay à %value",
+  "modules.relay1|block": "relais 1",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Relay": "Relais"
+}

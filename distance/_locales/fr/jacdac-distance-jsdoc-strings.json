@@ -1,0 +1,10 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.DistanceClient": "Un capteur qui mesure la distance de l'objet placé devant lui.",
+  "modules.DistanceClient.distance": "Distance entre le capteur et l'objet, en mètres.",
+  "modules.DistanceClient.distanceError": "Erreur possible sur la mesure.",
+  "modules.DistanceClient.maxRange": "La plus grande distance mesurable, en mètres.",
+  "modules.DistanceClient.minRange": "La plus petite distance mesurable, en mètres.",
+  "modules.DistanceClient.onDistanceChangedBy": "Lancer du code quand la distance a changé d'au moins cette valeur.",
+  "modules.DistanceClient.variant": "Le type de capteur."
+}

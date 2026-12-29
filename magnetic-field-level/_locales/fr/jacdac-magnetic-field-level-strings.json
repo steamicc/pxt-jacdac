@@ -1,0 +1,19 @@
+{
+  "jacdac.MagneticFieldLevelEvent.Active|block": "détecte un aimant",
+  "jacdac.MagneticFieldLevelEvent.Inactive|block": "ne détecte plus d'aimant",
+  "jacdac.MagneticFieldLevelVariant.AnalogNS|block": "analogique, nord et sud",
+  "jacdac.MagneticFieldLevelVariant.AnalogN|block": "analogique, nord",
+  "jacdac.MagneticFieldLevelVariant.AnalogS|block": "analogique, sud",
+  "jacdac.MagneticFieldLevelVariant.DigitalNS|block": "numérique, nord et sud",
+  "jacdac.MagneticFieldLevelVariant.DigitalN|block": "numérique, nord",
+  "jacdac.MagneticFieldLevelVariant.DigitalS|block": "numérique, sud",
+  "modules.MagneticFieldLevelClient.onEvent|block": "quand le %magneticfieldlevel %event",
+  "modules.MagneticFieldLevelClient.onStrengthChangedBy|block": "quand le champ magnétique du %magneticfieldlevel change de %threshold (\\%)",
+  "modules.MagneticFieldLevelClient.strength|block": "champ magnétique du %magneticfieldlevel (\\%)",
+  "modules.magneticFieldLevel1|block": "capteur 1",
+  "modules.magneticFieldLevel2|block": "capteur 2",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Environment": "Environnement"
+}

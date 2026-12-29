@@ -5,7 +5,9 @@
     "files": [
         "constants.ts",
         "client.g.ts",
-        "_locales/de/jacdac-relay-strings.json"
+        "_locales/de/jacdac-relay-strings.json",
+        "_locales/fr/jacdac-relay-strings.json",
+        "_locales/fr/jacdac-relay-jsdoc-strings.json"
     ],
     "testFiles": [
         "test.ts"

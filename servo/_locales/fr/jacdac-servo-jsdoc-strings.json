@@ -1,0 +1,22 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.ServoClient": "Un servomoteur : un moteur qui place son bras à l'angle demandé.",
+  "modules.ServoClient.actualAngle": "Angle réel du bras, en degrés, si le servo sait le mesurer.",
+  "modules.ServoClient.angle": "Angle demandé au servo, en degrés.",
+  "modules.ServoClient.enabled": "Vrai si le servo est activé.",
+  "modules.ServoClient.maxAngle": "Le plus grand angle possible, en degrés.",
+  "modules.ServoClient.maxPulse": "Durée de l'impulsion pour le plus grand angle, en microsecondes.",
+  "modules.ServoClient.minAngle": "Le plus petit angle possible, en degrés.",
+  "modules.ServoClient.minPulse": "Durée de l'impulsion pour le plus petit angle, en microsecondes.",
+  "modules.ServoClient.offset": "Correction ajoutée à l'angle, en degrés.",
+  "modules.ServoClient.onActualAngleChangedBy": "Lancer du code quand l'angle mesuré a changé d'au moins cette valeur.",
+  "modules.ServoClient.responseSpeed": "Temps que met le servo pour tourner de 60°.",
+  "modules.ServoClient.run": "Faire tourner un servo à rotation continue, de -100 (un sens) à 100 (l'autre sens).",
+  "modules.ServoClient.setAngle": "Placer le bras du servo à cet angle, en degrés.",
+  "modules.ServoClient.setEnabled": "Activer ou désactiver le servo. Désactivé, son bras tourne librement.",
+  "modules.ServoClient.setMaxPulse": "Régler la durée de l'impulsion pour le plus grand angle, en microsecondes.",
+  "modules.ServoClient.setMinPulse": "Régler la durée de l'impulsion pour le plus petit angle, en microsecondes.",
+  "modules.ServoClient.setOffset": "Corriger l'angle quand le bras est monté un peu de travers, en degrés.",
+  "modules.ServoClient.stallTorque": "La plus grande force du servo avant qu'il se bloque, en kg·cm.",
+  "modules.ServoClient.stop": "Arrêter un servo à rotation continue et couper sa commande."
+}

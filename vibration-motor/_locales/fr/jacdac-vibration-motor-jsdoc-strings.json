@@ -1,0 +1,8 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.VibrationMotorClient": "Un petit moteur qui fait vibrer le module.",
+  "modules.VibrationMotorClient.stop": "Arrêter la vibration en cours.",
+  "modules.VibrationMotorClient.vibrate": "Faire vibrer le moteur pendant une durée, avec une force de 0 à 100.",
+  "modules.VibrationMotorClient.vibrateMulti": "Jouer une suite de vibrations et de pauses. Une suite vide arrête le moteur.",
+  "modules.VibrationMotorClient.vibratePattern": "Jouer un rythme : « . » vibration courte, « - » longue, espace pour une pause, « , » courte et faible, « _ » longue et faible, « ' » courte et forte, « = » longue et forte."
+}

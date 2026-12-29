@@ -1,0 +1,7 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.ReflectedLightClient": "Un capteur qui éclaire une surface et mesure la lumière qu'elle renvoie, par exemple pour suivre une ligne.",
+  "modules.ReflectedLightClient.brightness": "Lumière renvoyée par la surface, de 0 (aucune) à 100.",
+  "modules.ReflectedLightClient.onBrightnessChangedBy": "Lancer du code quand la lumière réfléchie a changé d'au moins cette valeur.",
+  "modules.ReflectedLightClient.variant": "Le type de capteur."
+}

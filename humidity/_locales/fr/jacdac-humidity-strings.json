@@ -1,0 +1,9 @@
+{
+  "modules.HumidityClient.humidity|block": "humidité du %humidity (\\%)",
+  "modules.HumidityClient.onHumidityChangedBy|block": "quand l'humidité du %humidity change de %threshold (\\%)",
+  "modules.humidity1|block": "capteur 1",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Environment": "Environnement"
+}
