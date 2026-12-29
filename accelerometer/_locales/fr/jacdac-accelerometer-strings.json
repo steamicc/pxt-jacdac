@@ -15,7 +15,7 @@
   "modules.AccelerometerClient.x|block": "accélération x du %accelerometer (g)",
   "modules.AccelerometerClient.y|block": "accélération y du %accelerometer (g)",
   "modules.AccelerometerClient.z|block": "accélération z du %accelerometer (g)",
-  "modules.accelerometer1|block": "capteur 1",
+  "modules.accelerometer1|block": "capteur de mouvement 1",
   "modules|block": "Modules",
   "{id:category}Jacdac": "Jacdac",
   "{id:category}Modules": "Modules",
