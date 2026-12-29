@@ -5,7 +5,9 @@
     "files": [
         "constants.ts",
         "client.ts",
-        "_locales/de/jacdac-vibration-motor-strings.json"
+        "_locales/de/jacdac-vibration-motor-strings.json",
+        "_locales/fr/jacdac-vibration-motor-strings.json",
+        "_locales/fr/jacdac-vibration-motor-jsdoc-strings.json"
     ],
     "testFiles": [
         "test.ts"

@@ -1,0 +1,13 @@
+{
+  "jacdac.ReflectedLightVariant.InfraredAnalog|block": "infrarouge analogique",
+  "jacdac.ReflectedLightVariant.InfraredDigital|block": "infrarouge numérique",
+  "modules.ReflectedLightClient.brightness|block": "lumière réfléchie du %reflectedlight (\\%)",
+  "modules.ReflectedLightClient.onBrightnessChangedBy|block": "quand la lumière réfléchie du %reflectedlight change de %threshold (\\%)",
+  "modules.reflectedLight1|block": "capteur 1",
+  "modules.reflectedLight2|block": "capteur 2",
+  "modules.reflectedLight3|block": "capteur 3",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Environment": "Environnement"
+}

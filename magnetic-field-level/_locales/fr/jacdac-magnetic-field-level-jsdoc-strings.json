@@ -1,0 +1,11 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.MagneticFieldLevelClient": "Un capteur qui détecte la présence d'un aimant.",
+  "modules.MagneticFieldLevelClient.detected": "Vrai si un aimant est détecté.",
+  "modules.MagneticFieldLevelClient.onActive": "Lancer du code quand un aimant est détecté.",
+  "modules.MagneticFieldLevelClient.onEvent": "Lancer du code quand un aimant arrive ou s'éloigne.",
+  "modules.MagneticFieldLevelClient.onInactive": "Lancer du code quand l'aimant n'est plus détecté.",
+  "modules.MagneticFieldLevelClient.onStrengthChangedBy": "Lancer du code quand le champ magnétique a changé d'au moins cette valeur.",
+  "modules.MagneticFieldLevelClient.strength": "Force du champ magnétique, de -100 à 100. Elle vaut environ 0 sans aimant ; son signe dépend du pôle de l'aimant.",
+  "modules.MagneticFieldLevelClient.variant": "Le type de capteur."
+}

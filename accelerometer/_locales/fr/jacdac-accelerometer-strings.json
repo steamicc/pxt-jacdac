@@ -1,0 +1,23 @@
+{
+  "jacdac.AccelerometerEvent.FaceDown|block": "est à plat, à l'envers",
+  "jacdac.AccelerometerEvent.FaceUp|block": "est à plat, à l'endroit",
+  "jacdac.AccelerometerEvent.Force2g|block": "dépasse 2 g",
+  "jacdac.AccelerometerEvent.Force3g|block": "dépasse 3 g",
+  "jacdac.AccelerometerEvent.Force6g|block": "dépasse 6 g",
+  "jacdac.AccelerometerEvent.Force8g|block": "dépasse 8 g",
+  "jacdac.AccelerometerEvent.Freefall|block": "est en chute libre",
+  "jacdac.AccelerometerEvent.Shake|block": "est secoué",
+  "jacdac.AccelerometerEvent.TiltDown|block": "est penché vers le bas",
+  "jacdac.AccelerometerEvent.TiltLeft|block": "est penché à gauche",
+  "jacdac.AccelerometerEvent.TiltRight|block": "est penché à droite",
+  "jacdac.AccelerometerEvent.TiltUp|block": "est penché vers le haut",
+  "modules.AccelerometerClient.onEvent|block": "quand le %accelerometer %event",
+  "modules.AccelerometerClient.x|block": "accélération x du %accelerometer (g)",
+  "modules.AccelerometerClient.y|block": "accélération y du %accelerometer (g)",
+  "modules.AccelerometerClient.z|block": "accélération z du %accelerometer (g)",
+  "modules.accelerometer1|block": "capteur 1",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Movement": "Mouvement"
+}

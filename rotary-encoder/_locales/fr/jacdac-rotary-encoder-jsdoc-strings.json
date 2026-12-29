@@ -1,0 +1,8 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.RotaryEncoderClient": "Un bouton qui tourne sans fin, cran par cran.",
+  "modules.RotaryEncoderClient.clicker": "Vrai si le bouton rotatif peut aussi s'enfoncer.",
+  "modules.RotaryEncoderClient.clicksPerTurn": "Nombre de crans par tour.",
+  "modules.RotaryEncoderClient.onPositionChanged": "Lancer du code quand le bouton tourne.",
+  "modules.RotaryEncoderClient.position": "Nombre de crans depuis la mise sous tension : 1 de plus par cran dans le sens des aiguilles d'une montre, 1 de moins dans l'autre sens."
+}

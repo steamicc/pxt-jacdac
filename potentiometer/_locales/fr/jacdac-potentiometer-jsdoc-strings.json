@@ -1,0 +1,7 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.PotentiometerClient": "Un bouton à glisser ou à tourner, d'un bout à l'autre de sa course.",
+  "modules.PotentiometerClient.onPositionChangedBy": "Lancer du code quand la position a changé d'au moins cette valeur.",
+  "modules.PotentiometerClient.position": "Position du potentiomètre, de 0 à 100.",
+  "modules.PotentiometerClient.variant": "Le type de potentiomètre."
+}

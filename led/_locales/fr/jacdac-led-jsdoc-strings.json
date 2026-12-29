@@ -1,0 +1,23 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.LedClient": "Un module qui porte une ou plusieurs LED de couleur.",
+  "modules.LedClient.actualBrightness": "Luminosité obtenue, de 0 à 1. Elle peut être plus faible que la luminosité demandée, quand le module limite sa consommation.",
+  "modules.LedClient.brightness": "Luminosité demandée, de 0 (éteint) à 1.",
+  "modules.LedClient.ledsPerPixel": "Nombre de LED allumées ensemble pour chaque point.",
+  "modules.LedClient.luminousIntensity": "Intensité lumineuse de toutes les LED à pleine luminosité, en millicandelas.",
+  "modules.LedClient.maxPower": "Courant maximal que le module peut consommer, en milliampères.",
+  "modules.LedClient.numColumns": "Nombre de colonnes, si les LED forment une matrice.",
+  "modules.LedClient.numPixels": "Nombre de LED du module.",
+  "modules.LedClient.pixels": "Les couleurs des LED, à la suite dans un tampon.",
+  "modules.LedClient.plotBarGraph": "Allumer d'autant plus de LED que la valeur est grande. Sans maximum, l'échelle s'adapte aux valeurs.",
+  "modules.LedClient.rotate": "Déplacer les couleurs vers les LED suivantes ; celles de la fin reviennent au début.",
+  "modules.LedClient.setAll": "Donner la même couleur à toutes les LED.",
+  "modules.LedClient.setBrightness": "Choisir la luminosité, de 0 (éteint) à 1.",
+  "modules.LedClient.setMaxPower": "Limiter le courant que le module peut consommer, en milliampères.",
+  "modules.LedClient.setPixelColor": "Changer la couleur d'une LED. La première porte le numéro 0.",
+  "modules.LedClient.setPixels": "Changer les couleurs de toutes les LED à partir d'un tampon.",
+  "modules.LedClient.shift": "Déplacer les couleurs vers les LED suivantes ; les premières s'éteignent.",
+  "modules.LedClient.show": "Envoyer tout de suite les couleurs au module.",
+  "modules.LedClient.variant": "La forme du module.",
+  "modules.LedClient.waveLength": "Longueur d'onde de la LED, si elle n'a qu'une couleur, en nanomètres."
+}

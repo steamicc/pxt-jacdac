@@ -1,0 +1,9 @@
+{
+  "jacdac": "Services Jacdac",
+  "jacdac.Client.isConnected": "Vrai si le module est branché et reconnu.",
+  "jacdac.Client.onConnectionChanged": "Lancer du code quand le module est branché ou débranché.",
+  "modules": "Modules Jacdac",
+  "modules.SettingsClient": "Un espace qui garde des réglages, même sans alimentation.",
+  "modules.SettingsClient.get": "Lire un réglage. La valeur est vide s'il n'existe pas.",
+  "modules.SettingsClient.onChange": "Lancer du code quand un réglage a changé."
+}

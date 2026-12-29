@@ -10,7 +10,9 @@
         "constants.ts",
         "client.ts",
         "clients.ts",
-        "_locales/de/jacdac-servo-strings.json"
+        "_locales/de/jacdac-servo-strings.json",
+        "_locales/fr/jacdac-servo-strings.json",
+        "_locales/fr/jacdac-servo-jsdoc-strings.json"
     ],
     "testFiles": [
         "test.microbit.ts"

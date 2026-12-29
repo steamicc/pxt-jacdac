@@ -1,0 +1,8 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.SoilMoistureClient": "Un capteur qui mesure l'humidité de la terre.",
+  "modules.SoilMoistureClient.moisture": "Humidité du sol, de 0 (sec) à 100 (mouillé).",
+  "modules.SoilMoistureClient.moistureError": "Erreur possible sur la mesure.",
+  "modules.SoilMoistureClient.onMoistureChangedBy": "Lancer du code quand l'humidité du sol a changé d'au moins cette valeur.",
+  "modules.SoilMoistureClient.variant": "Le type de capteur."
+}

@@ -1,0 +1,9 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.HumidityClient": "Un capteur qui mesure l'humidité de l'air.",
+  "modules.HumidityClient.humidity": "Humidité relative de l'air, de 0 (air sec) à 100.",
+  "modules.HumidityClient.humidityError": "Erreur possible sur la mesure.",
+  "modules.HumidityClient.maxHumidity": "La plus grande humidité mesurable.",
+  "modules.HumidityClient.minHumidity": "La plus petite humidité mesurable.",
+  "modules.HumidityClient.onHumidityChangedBy": "Lancer du code quand l'humidité a changé d'au moins cette valeur."
+}

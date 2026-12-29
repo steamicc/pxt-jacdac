@@ -5,7 +5,9 @@
     "files": [
         "constants.ts",
         "client.g.ts",
-        "_locales/de/jacdac-magnetic-field-level-strings.json"
+        "_locales/de/jacdac-magnetic-field-level-strings.json",
+        "_locales/fr/jacdac-magnetic-field-level-strings.json",
+        "_locales/fr/jacdac-magnetic-field-level-jsdoc-strings.json"
     ],
     "testFiles": [
         "test.ts"

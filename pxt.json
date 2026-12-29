@@ -65,7 +65,9 @@
         "servers.ts",
         "version.ts",
         "button/button-smasher.md",
-        "_locales/de/jacdac-strings.json"
+        "_locales/de/jacdac-strings.json",
+        "_locales/fr/jacdac-strings.json",
+        "_locales/fr/jacdac-jsdoc-strings.json"
     ],
     "testFiles": [
         "test.microbit.ts",

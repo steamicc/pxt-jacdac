@@ -5,7 +5,9 @@
     "files": [
         "constants.ts",
         "client.ts",
-        "_locales/de/jacdac-humidity-strings.json"
+        "_locales/de/jacdac-humidity-strings.json",
+        "_locales/fr/jacdac-humidity-strings.json",
+        "_locales/fr/jacdac-humidity-jsdoc-strings.json"
     ],
     "supportedTargets": [
         "arcade",

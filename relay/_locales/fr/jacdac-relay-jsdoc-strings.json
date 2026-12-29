@@ -1,0 +1,8 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.RelayClient": "Un interrupteur commandé par le programme.",
+  "modules.RelayClient.active": "Vrai si le relais est activé.",
+  "modules.RelayClient.maxSwitchingCurrent": "Courant maximal que le relais peut commuter, en milliampères.",
+  "modules.RelayClient.setActive": "Activer ou désactiver le relais.",
+  "modules.RelayClient.variant": "Le type de relais."
+}

@@ -1,0 +1,13 @@
+{
+  "modules.RotaryEncoderClient.onPositionChanged|block": "quand la position du %rotaryencoder change",
+  "modules.RotaryEncoderClient.position|block": "position du %rotaryencoder (crans)",
+  "modules.rotaryEncoder1|block": "bouton rotatif 1",
+  "modules.rotaryEncoder2|block": "bouton rotatif 2",
+  "modules.rotaryEncoder3|block": "bouton rotatif 3",
+  "modules.rotaryEncoder4|block": "bouton rotatif 4",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Rotary Encoder": "Bouton rotatif",
+  "{id:group}Slider": "Potentiomètre"
+}

@@ -1,0 +1,19 @@
+{
+  "modules.ServoClient.actualAngle|block": "angle mesuré du %servo (°)",
+  "modules.ServoClient.angle|block": "angle du %servo (°)",
+  "modules.ServoClient.enabled|block": "le %servo est activé",
+  "modules.ServoClient.onActualAngleChangedBy|block": "quand l'angle mesuré du %servo change de %threshold (°)",
+  "modules.ServoClient.run|block": "tourner en continu le %servo à %speed=speedPicker \\%",
+  "modules.ServoClient.setAngle|block": "tourner le %servo à %value °",
+  "modules.ServoClient.setEnabled|block": "mettre le %servo à %value=toggleOnOff",
+  "modules.ServoClient.stop|block": "arrêter la rotation continue du %servo",
+  "modules.servo1|block": "servo 1",
+  "modules.servo2|block": "servo 2",
+  "modules.servo3|block": "servo 3",
+  "modules.servo4|block": "servo 4",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Servo": "Servo",
+  "{id:group}Servo (Continuous)": "Servo à rotation continue"
+}

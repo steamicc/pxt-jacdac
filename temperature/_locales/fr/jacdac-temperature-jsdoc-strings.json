@@ -1,0 +1,10 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.TemperatureClient": "Un capteur qui mesure la température.",
+  "modules.TemperatureClient.maxTemperature": "La plus haute température mesurable.",
+  "modules.TemperatureClient.minTemperature": "La plus basse température mesurable.",
+  "modules.TemperatureClient.onTemperatureChangedBy": "Lancer du code quand la température a changé d'au moins cette valeur.",
+  "modules.TemperatureClient.temperature": "Température, en degrés Celsius.",
+  "modules.TemperatureClient.temperatureError": "Erreur possible sur la mesure.",
+  "modules.TemperatureClient.variant": "Le type de thermomètre."
+}

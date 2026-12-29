@@ -1,0 +1,10 @@
+{
+  "modules.VibrationMotorClient.vibratePattern|block": "faire vibrer le %vibration au rythme %pattern",
+  "modules.VibrationMotorClient.vibrate|block": "faire vibrer le %vibration pendant %millis ms à %intensity \\%",
+  "modules.vibrationMotor1|block": "vibreur 1",
+  "modules.vibrationMotor2|block": "vibreur 2",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Vibration motor": "Vibreur"
+}

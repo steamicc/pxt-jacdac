@@ -1,0 +1,23 @@
+{
+  "jacdac.LedVariant.Jewel|block": "pastille",
+  "jacdac.LedVariant.Matrix|block": "matrice",
+  "jacdac.LedVariant.Ring|block": "anneau",
+  "jacdac.LedVariant.Stick|block": "barrette",
+  "jacdac.LedVariant.Strip|block": "ruban",
+  "modules.LedClient.brightness|block": "luminosité du %led",
+  "modules.LedClient.numPixels|block": "nombre de LED du %led",
+  "modules.LedClient.plotBarGraph|block": "sur le %strip, afficher une barre de $value||sur $high",
+  "modules.LedClient.rotate|block": "faire tourner les LED du %display de %offset",
+  "modules.LedClient.setAll|block": "mettre toutes les LED du %display en %rgb=colorNumberPicker",
+  "modules.LedClient.setBrightness|block": "mettre la luminosité du %led à %value",
+  "modules.LedClient.setPixelColor|block": "sur le %display, mettre la LED %index en %rgb=colorNumberPicker",
+  "modules.LedClient.shift|block": "décaler les LED du %display de %offset",
+  "modules.led1|block": "module LED 1",
+  "modules.led2|block": "module LED 2",
+  "modules.led3|block": "module LED 3",
+  "modules.led4|block": "module LED 4",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}LED": "LED"
+}

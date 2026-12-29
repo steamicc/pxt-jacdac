@@ -1,0 +1,14 @@
+{
+  "jacdac.SoilMoistureVariant.Capacitive|block": "capacitif",
+  "jacdac.SoilMoistureVariant.Resistive|block": "résistif",
+  "modules.SoilMoistureClient.moisture|block": "humidité du sol du %soilmoisture (\\%)",
+  "modules.SoilMoistureClient.onMoistureChangedBy|block": "quand l'humidité du sol du %soilmoisture change de %threshold (\\%)",
+  "modules.soilMoisture1|block": "capteur 1",
+  "modules.soilMoisture2|block": "capteur 2",
+  "modules.soilMoisture3|block": "capteur 3",
+  "modules.soilMoisture4|block": "capteur 4",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Environment": "Environnement"
+}

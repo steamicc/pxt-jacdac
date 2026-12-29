@@ -1,0 +1,13 @@
+{
+  "jacdac.PotentiometerVariant.Hall|block": "à effet Hall",
+  "jacdac.PotentiometerVariant.Rotary|block": "rotatif",
+  "jacdac.PotentiometerVariant.Slider|block": "à glissière",
+  "modules.PotentiometerClient.onPositionChangedBy|block": "quand la position du %potentiometer change de %threshold (\\%)",
+  "modules.PotentiometerClient.position|block": "position du %potentiometer (\\%)",
+  "modules.potentiometer1|block": "potentiomètre 1",
+  "modules.potentiometer2|block": "potentiomètre 2",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Slider": "Potentiomètre"
+}
