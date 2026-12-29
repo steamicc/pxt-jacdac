@@ -1,0 +1,8 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.LightLevelClient": "Un capteur qui mesure la lumière qu'il reçoit.",
+  "modules.LightLevelClient.lightLevel": "Lumière reçue par le capteur, de 0 (obscurité) à 100.",
+  "modules.LightLevelClient.lightLevelError": "Erreur possible sur la mesure.",
+  "modules.LightLevelClient.onLightLevelChangedBy": "Lancer du code quand la lumière a changé d'au moins cette valeur.",
+  "modules.LightLevelClient.variant": "Le type de capteur."
+}
