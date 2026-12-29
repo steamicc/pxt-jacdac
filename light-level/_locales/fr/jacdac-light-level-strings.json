@@ -1,0 +1,14 @@
+{
+  "jacdac.LightLevelVariant.PhotoResistor|block": "photorésistance",
+  "jacdac.LightLevelVariant.ReverseBiasedLED|block": "LED montée à l'envers",
+  "modules.LightLevelClient.lightLevel|block": "lumière du %lightlevel (\\%)",
+  "modules.LightLevelClient.onLightLevelChangedBy|block": "quand la lumière du %lightlevel change de %threshold (\\%)",
+  "modules.lightLevel1|block": "capteur 1",
+  "modules.lightLevel2|block": "capteur 2",
+  "modules.lightLevel3|block": "capteur 3",
+  "modules.lightLevel4|block": "capteur 4",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Environment": "Environnement"
+}

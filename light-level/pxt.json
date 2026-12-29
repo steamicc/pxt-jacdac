@@ -6,7 +6,9 @@
         "constants.ts",
         "client.g.ts",
         "clients.ts",
-        "_locales/de/jacdac-light-level-strings.json"
+        "_locales/de/jacdac-light-level-strings.json",
+        "_locales/fr/jacdac-light-level-strings.json",
+        "_locales/fr/jacdac-light-level-jsdoc-strings.json"
     ],
     "testFiles": [],
     "supportedTargets": [
