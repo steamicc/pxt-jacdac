@@ -106,6 +106,18 @@ namespace jacdac {
     }
 
     /**
+     * Tells the simulator the roles of the missing modules, one per line, for it to show them. Nothing on a board.
+     **/
+    //% shim=jacdac::__missingModules
+    export function __missingModules(roles: string): void {
+        control.simmessages.send(
+            "jacdac-missing-modules",
+            Buffer.fromUTF8(roles),
+            true
+        )
+    }
+
+    /**
      * Reads the diagnostics struct provided by the physical layer. Returns a buffer or NULL.
      **/
     //% shim=jacdac::__physGetDiagnostics

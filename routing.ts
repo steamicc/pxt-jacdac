@@ -154,6 +154,7 @@ namespace jacdac {
             this.emit(SELF_ANNOUNCE)
             for (const cl of this.allClients) cl.announceCallback()
             this.gcDevices()
+            this.reportMissingModules()
 
             // send resetin to whoever wants to listen for it
             if (this.isClient && this.resetIn)
@@ -173,6 +174,24 @@ namespace jacdac {
                     jacdac.roleManagerServer.bindRoles()
                 }
             }
+        }
+
+        /**
+         * Names in the console each module that the program uses and that is not there: once when it is not found, and
+         * once each time it goes away. The simulator is given the list of the missing ones, each time it changes.
+         */
+        private reportMissingModules() {
+            if (this.proxyMode) return
+            let changed = false
+            for (const cl of this.allClients)
+                if (cl._reportMissing()) changed = true
+            if (changed)
+                __missingModules(
+                    this.allClients
+                        .filter(cl => cl.missing)
+                        .map(cl => cl.roleName)
+                        .join("\n")
+                )
         }
 
         detachClient(client: Client) {
@@ -1046,6 +1065,9 @@ namespace jacdac {
         protected supressLog: boolean
         started: boolean
         private startTime: number
+        /** The module was not found in time, or went away: said in the console. */
+        missing = false
+        private lostTime: number
         protected advertisementData: Buffer
         protected systemActive = false
         private _registeredEvents: number[]
@@ -1123,7 +1145,7 @@ namespace jacdac {
         /**
          * Indicates if the client is bound to a server
          */
-        //% blockId=jd_client_is_connected block="%client connected"
+        //% blockId=jd_client_is_connected block="%client connected" help=jacdac
         //% group="Roles" weight=50 blockGap=8
         //% blockNamespace="modules"
         isConnected() {
@@ -1134,7 +1156,7 @@ namespace jacdac {
         /**
          * Raised when a server is connected or disconnected
          */
-        //% blockId=jd_client_on_connection_changed block="on %client $state"
+        //% blockId=jd_client_on_connection_changed block="on %client $state" help=jacdac
         //% group="Roles" weight=49 blockGap=8
         //% blockNamespace="modules"
         onConnectionChanged(state: ClientConnectionState, handler: () => void) {
@@ -1207,6 +1229,7 @@ namespace jacdac {
                 this.device = null
                 bus.detachClient(this)
             }
+            this.lostTime = control.millis()
             this.emit(DISCONNECT)
             this.raiseEvent(ClientConnectionState.Disconnected)
         }
@@ -1283,6 +1306,28 @@ namespace jacdac {
                 this.isConnected() ||
                 control.millis() - this.startTime < CLIENT_DISCOVERY_TIMEOUT
             )
+        }
+
+        /**
+         * Says once in the console that no module is bound. A module that only changes roles, or restarts, is bound
+         * again before. No colon, comma nor number first in the line: an editor would draw it as data.
+         * Returns true when `missing` changes.
+         */
+        _reportMissing(): boolean {
+            const since = this.lostTime || this.startTime
+            const missing =
+                !this.isConnected() &&
+                control.millis() - since >= CLIENT_DISCOVERY_TIMEOUT
+            if (missing == this.missing) return false
+            this.missing = missing
+            if (missing && !this.supressLog)
+                console.add(
+                    ConsolePriority.Warning,
+                    `Jacdac module "${this.roleName}" is ${
+                        this.lostTime ? "unplugged" : "missing"
+                    }`
+                )
+            return true
         }
 
         destroy() {

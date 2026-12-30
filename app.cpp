@@ -216,6 +216,10 @@ void __physStart() {
 #endif
 }
 
+// Only the simulator shows them: see jdsim.ts.
+//%
+void __missingModules(String roles) {}
+
 //%
 Buffer __physGetDiagnostics() {
     if (!jd_is_running())
