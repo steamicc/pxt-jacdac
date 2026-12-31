@@ -6,7 +6,9 @@
         "constants.ts",
         "client.g.ts",
         "clients.ts",
-        "_locales/de/jacdac-acidity-strings.json"
+        "_locales/de/jacdac-acidity-strings.json",
+        "_locales/fr/jacdac-acidity-strings.json",
+        "_locales/fr/jacdac-acidity-jsdoc-strings.json"
     ],
     "supportedTargets": [
         "microbit",

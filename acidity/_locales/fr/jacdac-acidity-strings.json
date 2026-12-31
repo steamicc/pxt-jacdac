@@ -1,0 +1,12 @@
+{
+  "modules.AcidityClient.acidity|block": "acidité (pH) du %acidity",
+  "modules.AcidityClient.onAcidityChangedBy|block": "quand l'acidité (pH) du %acidity change de %threshold",
+  "modules.acidity1|block": "capteur de pH 1",
+  "modules.acidity2|block": "capteur de pH 2",
+  "modules.acidity3|block": "capteur de pH 3",
+  "modules.acidity4|block": "capteur de pH 4",
+  "modules|block": "Modules",
+  "{id:category}Jacdac": "Jacdac",
+  "{id:category}Modules": "Modules",
+  "{id:group}Environment": "Environnement"
+}
