@@ -1,0 +1,79 @@
+name: CI
+
+# Checks of steamicc. The upstream workflow makecode.yml is kept as is and disabled in the
+# settings of the repository: it compiles C++ with an online service that Microsoft has
+# disabled ("the legacy compile extension API is disabled"). makecode-steami compiles these
+# sources for the STeaMi board.
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  lint:
+    name: lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # The workflows of steamicc only: the others come from upstream.
+      - name: Lint the workflows (actionlint 1.7.12)
+        run: >-
+          docker run --rm -v "$PWD:/repo:ro" -w /repo
+          rhysd/actionlint:1.7.12@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667
+          -color -shellcheck= -pyflakes=
+          .github/workflows/check-commits.yml .github/workflows/ci.yml
+          .github/workflows/pr-title.yml
+
+  # The JavaScript of all the extensions, for the three editors.
+  build:
+    name: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "26.15.0"
+          package-manager-cache: false
+
+      - name: Install the MakeCode command
+        run: npm install --global makecode@1.3.6
+
+      - name: Build for the micro:bit
+        run: makecode -u -j --mono-repo -c mkc.json
+
+      - name: Build for Arcade
+        run: makecode -u -j --mono-repo -c mkc-arcade.json
+
+      - name: Build for the Calliope mini
+        run: makecode -u -j --mono-repo -c mkc-calliope.json
+
+  # Green when all the other jobs of the workflow are. Required check: do not rename it.
+  ci-ok:
+    name: ci-ok
+    needs: [lint, build]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Read the results of the other jobs
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: |
+          jq -r 'to_entries[] | "\(.key): \(.value.result)"' <<< "$RESULTS"
+          jq -e 'all(.[]; .result == "success")' <<< "$RESULTS"

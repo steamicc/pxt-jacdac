@@ -30,27 +30,16 @@ jobs:
             - run: makecode -u -j --mono-repo -c mkc.json
             - run: makecode -u -j --mono-repo -c mkc-arcade.json
             - run: makecode -u -j --mono-repo -c mkc-calliope.json
-            # steamicc: the steps below compile C++ with an online service that Microsoft has
-            # disabled ("the legacy compile extension API is disabled"). They are kept for the
-            # tags, as upstream. makecode-steami compiles these sources for the STeaMi board.
             - run: makecode -c mkc.json
-              if: startsWith(github.ref, 'refs/tags/')
             - run: makecode -c mkc-arcade.json --hw F4,D5,N4,N3
-              if: startsWith(github.ref, 'refs/tags/')
             - run: cd tools/multitool && makecode --hw F4,D5,N4,N3
-              if: startsWith(github.ref, 'refs/tags/')
             - run: cd tools/microbit-oob && makecode
-              if: startsWith(github.ref, 'refs/tags/')
             - run: cd tools/microbit-jukebox && makecode
-              if: startsWith(github.ref, 'refs/tags/')
             - run: cd tools/farm-beats && makecode
-              if: startsWith(github.ref, 'refs/tags/')
 # for now, don't run the others, as they don't point here
 #            - run: ./test-others.sh
             - run: ./copy-release-files.sh
-              if: startsWith(github.ref, 'refs/tags/')
             - name: Upload release files
-              if: startsWith(github.ref, 'refs/tags/')
               uses: actions/upload-artifact@v4
               with:
                   name: release-files
