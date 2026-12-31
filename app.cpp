@@ -50,6 +50,11 @@ static void queue_cnt() {
 extern "C" void app_queue_annouce() {
     //    LOG("announce");
     queue_cnt();
+    // The message bus drops an event when its queue is full, for instance while a program keeps the
+    // processor. app_handle_frame() raises EVT_DATA_READY once, until the frames are read: if this
+    // one was lost, nothing would ever be read. Raise it again while frames wait.
+    if (rxQ)
+        raiseEvent(DEVICE_ID, EVT_DATA_READY);
     raiseEvent(DEVICE_ID, EVT_QUEUE_ANNOUNCE);
 }
 

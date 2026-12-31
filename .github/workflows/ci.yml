@@ -36,6 +36,18 @@ jobs:
           .github/workflows/check-commits.yml .github/workflows/ci.yml
           .github/workflows/pr-title.yml
 
+  tests:
+    name: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Test the queue of received frames on the computer
+        run: make -C tools/native-tests
+
   # The JavaScript of all the extensions, for the three editors.
   build:
     name: build
@@ -66,7 +78,7 @@ jobs:
   # Green when all the other jobs of the workflow are. Required check: do not rename it.
   ci-ok:
     name: ci-ok
-    needs: [lint, build]
+    needs: [lint, tests, build]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 10
