@@ -1,0 +1,9 @@
+{
+  "modules": "Modules Jacdac",
+  "modules.AcidityClient": "Un capteur qui mesure l'acidité de l'eau, appelée pH.",
+  "modules.AcidityClient.acidity": "Le pH de l'eau : 7 pour une eau neutre, moins si elle est acide, plus si elle est basique.",
+  "modules.AcidityClient.acidityError": "Erreur possible sur la mesure.",
+  "modules.AcidityClient.maxAcidity": "Le plus grand pH mesurable.",
+  "modules.AcidityClient.minAcidity": "Le plus petit pH mesurable.",
+  "modules.AcidityClient.onAcidityChangedBy": "Lancer du code quand le pH a changé d'au moins cette valeur."
+}
